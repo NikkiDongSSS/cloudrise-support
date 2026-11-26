@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "providers": {
+    "influto": { "enabled": true },
+    "insert": { "enabled": false }
+  },
+  "codeOrder": ["influto", "insert"],
+  "showCodeEntry": true,
+  "linkAttribution": false
+}

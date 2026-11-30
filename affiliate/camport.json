@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "providers": {
+    "influto": {
+      "enabled": true,
+      "apiKey": "it_s_eq9WW7WmTnEassFuqajTlMzixovHAoeRvtne-OGgE"
+    },
+    "insert": {
+      "enabled": false,
+      "companyCode": ""
+    }
+  },
+  "codeOrder": [
+    "influto",
+    "insert"
+  ],
+  "showCodeEntry": true,
+  "linkAttribution": false
+}
